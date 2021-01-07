@@ -1,0 +1,236 @@
+=Functions=
+== '''world''' ==
+Gets the world object containing this entity.
+
+''Returns:'' '''JSWorld''
+
+------
+== '''getEquipmentInSlot''' ==
+Gets the item currently equipped in the given slot.
+
+''Returns:'' '''JSItem''
+{| class="article-table"
+!Type
+!Parameter (* = required)
+!Description
+|-
+|int
+|slot*
+|The slot to check. 0=held item, 1-4=armor
+|}
+
+------
+== '''getHeldItem''' ==
+Gets the item currently held in this entity's hand.
+
+''Returns:'' '''JSItem''
+
+------
+== '''hasPotionEffect''' ==
+Checks if this entity currently has the specified potion effect applied on them.
+
+''Returns:'' '''boolean''
+{| class="article-table"
+!Type
+!Parameter (* = required)
+!Description
+|-
+|int
+|id*
+|The numeric potion id of the effect that is being checked for: [https://minecraft.gamepedia.com/Java_Edition_data_value#Effects Minecraft wiki: Java_Edition_data_value#Effects]
+|}
+
+------
+== '''hasStatusEffect''' ==
+Checks if this entity currently has the specified FiskHeroes status effect applied on them.
+
+''Returns:'' '''boolean''
+{| class="article-table"
+!Type
+!Parameter (* = required)
+!Description
+|-
+|String
+|key*
+|The namespaced id of the effect that is being checked for (ex. ''"fiskheroes:velocity_nine"'')
+|}
+
+------
+== '''getHealth''' ==
+Gets the current health of this entity, in half-hearts.
+
+''Returns:'' '''double''
+
+------
+== '''getMaxHealth''' ==
+Gets the current maximum health of this entity, in half-hearts.
+
+''Returns:'' '''double''
+
+------
+== '''getAbsorptionAmount''' ==
+Gets the current amount of absorption on this entity, in half-hearts.
+
+''Returns:'' '''double''
+
+------
+== '''getAir''' ==
+Gets the remaining air supply of this entity before drowning, in ticks.
+
+''Returns:'' '''int''
+
+------
+== '''isSneaking''' ==
+Checks if this entity is currently crouching.
+
+''Returns:'' '''boolean''
+
+------
+== '''isSprinting''' ==
+Checks if this entity is currently sprinting.
+
+''Returns:'' '''boolean''
+
+------
+== '''isBurning''' ==
+Checks if this entity is currently on fire.
+
+''Returns:'' '''boolean''
+
+------
+== '''isOnGround''' ==
+Checks if this entity is currently standing on solid ground.
+
+''Returns:'' '''boolean''
+
+------
+== '''isAlive''' ==
+Checks if this entity is currently alive.
+
+''Returns:'' '''boolean''
+
+------
+== '''isInvulnerable''' ==
+Checks if this entity is invulnerable, i.e. they can't take any damage.
+
+''Returns:'' '''boolean''
+
+------
+== '''isInWater''' ==
+Checks if this entity is currently standing in a block of water.
+
+''Returns:'' '''boolean''
+
+------
+== '''isDisplayStand''' ==
+Checks if this entity is a display stand.
+
+''Returns:'' '''boolean''
+
+------
+== '''isBookPlayer''' ==
+Checks if this entity is a suit preview in the Metahuman Log.
+
+''Returns:'' '''boolean''
+
+------
+== '''isPlayer''' ==
+Checks if this entity is a player.
+
+''Returns:'' '''boolean''
+
+------
+== '''asPlayer''' ==
+Gets this entity as a player object.
+
+''Returns:'' '''JSPlayer''
+
+------
+== '''getName''' ==
+Gets the name of this entity. If this entity is a player, their username will be returned.
+
+''Returns:'' '''String''
+
+------
+== '''posX''' ==
+Gets the x-coordinate of where this entity is in the world.
+
+''Returns:'' '''double''
+
+------
+== '''posY''' ==
+Gets the y-coordinate of where this entity is in the world.
+
+''Returns:'' '''double''
+
+------
+== '''posZ''' ==
+Gets the z-coordinate of where this entity is in the world.
+
+''Returns:'' '''double''
+
+------
+== '''pos''' ==
+Gets the position of this entity in the world, represented as a vector.
+
+''Returns:'' '''JSVector''
+
+------
+== '''getData''' ==
+Retrieves the value of a data variable for this entity.
+
+''Returns:'' '''Object''
+{| class="article-table"
+!Type
+!Parameter (* = required)
+!Description
+|-
+|String
+|key*
+|The namespaced id of the data for which the value is being retrieved: [https://docs.google.com/spreadsheets/d/18vVcQwV_iqevRZj3fvAsvXZL9_Rh2h0BM9ug9LyrN1Q/edit?usp=sharing Complete list of data variables]
+|}
+
+------
+== '''getInterpolatedData''' ==
+Retrieves the value of a data variable for this entity, using interpolation to smooth out decimal values. Use only for rendering.
+
+''Returns:'' '''Object''
+{| class="article-table"
+!Type
+!Parameter (* = required)
+!Description
+|-
+|String
+|key*
+|The namespaced id of the data for which the value is being retrieved: [https://docs.google.com/spreadsheets/d/18vVcQwV_iqevRZj3fvAsvXZL9_Rh2h0BM9ug9LyrN1Q/edit?usp=sharing Complete list of data variables]
+|}
+
+------
+== '''playSound''' ==
+Retrieves the value of a data variable for this entity, using interpolation to smooth out decimal values. Use only for rendering.
+
+''Returns:'' '''Object''
+
+''Example:''
+<source lang="javascript">
+entity.playSound("fiskheroes:random.fire.on", 1.0, 1.0);
+</source>
+{| class="article-table"
+!Type
+!Parameter (* = required)
+!Description
+|-
+|String
+|sound*
+|The namespaced sound id of the sound effect to be played
+|-
+|double
+|volume*
+|The volume multiplier at which the sound should be played
+|-
+|double
+|pitch*
+|The pitch multiplier at which the sound should be played
+|}
+
+__FORCETOC__
