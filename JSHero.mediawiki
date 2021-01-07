@@ -1,0 +1,385 @@
+=Functions=
+== '''setName (required)''' ==
+Sets the name of this hero.
+
+''Example:''
+<source lang="javascript">
+hero.setName("hero.fiskheroes.iron_man.name"); // "Iron-Man"
+</source>
+''or''
+<source lang="javascript">
+hero.setName("Superman"); // "Superman"
+</source>
+{| class="article-table"
+!Type
+!Parameter (* = required)
+!Description
+|-
+|String
+|name*
+|A translation key to be used for the name
+|}
+
+------
+== '''setVersion''' ==
+Specifies a version or continuity that this hero belongs to.
+
+''Example:''
+<source lang="javascript">
+hero.setVersion("item.superhero_armor.version.dceu"); // "<HeroName> (DCEU)"
+</source>
+''or''
+<source lang="javascript">
+hero.setVersion("Bob's Universe"); // "<HeroName> (Bob's Universe)"
+</source>
+{| class="article-table"
+!Type
+!Parameter (* = required)
+!Description
+|-
+|String
+|version*
+|A translation key to be used for the version
+|}
+
+------
+== '''setTier (required)''' ==
+Sets the tier to be used for this hero.
+
+''Example:''
+<source lang="javascript">
+hero.setTier(3); // This hero will be a tier 3 suit
+</source>
+{| class="article-table"
+!Type
+!Parameter (* = required)
+!Description
+|-
+|int
+|tier*
+|The tier to be used. Must be an integer value between '''1''' and '''5''' (inclusive)
+|}
+
+------
+== '''hide''' ==
+Hides this hero from creative tabs, the Suit Fabricator, and Not Enough Items.
+
+''Example:''
+<source lang="javascript">
+hero.hide();
+</source>
+
+------
+== '''setHelmet, setChestplate, setLeggings, setBoots (required)''' ==
+Registers an armor piece to this hero, with an associated name.
+
+''Example:''
+<source lang="javascript">
+// This hero will only have 3 pieces
+hero.setChestplate("item.superhero_armor.piece.jacket");
+hero.setLeggings("Pantaloons"); // "<HeroName>'s Pantaloons"
+hero.setBoots("item.superhero_armor.piece.shoes");
+</source>
+{| class="article-table"
+!Type
+!Parameter (* = required)
+!Description
+|-
+|String
+|name*
+|A translation key to be used for the armor piece
+|}
+
+------
+== '''addEquipment''' ==
+Specifies an item associated with this hero.
+
+''Example:''
+<source lang="javascript">
+hero.addEquipment("minecraft:diamond_sword", 100, "{display:{Name:\"Test\"}}"); // diamond sword with the name "Test", with 100 durability taken off it
+hero.addEquipment("minecraft:dye", 1); // red dye
+</source>
+{| class="article-table"
+!Type
+!Parameter (* = required)
+!Description
+|-
+|String
+|id*
+|The namespaced item id (i.e. ''"minecraft:stone"'')
+|-
+|int
+|metadata
+|The metadata of that item
+|-
+|String
+|nbt
+|Any relevant NBT data for that item
+|}
+
+------
+== '''addAbilities''' ==
+Adds one or more abilities to this hero.
+
+''Example:''
+<source lang="javascript">
+hero.addAbilities("fiskheroes:size_manipulation");
+</source>
+''or''
+<source lang="javascript">
+hero.addAbilities("fiskheroes:pyrokinesis", "fiskheroes:propelled_flight", "fiskheroes:fire_immunity");
+</source>
+{| class="article-table"
+!Type
+!Parameter (* = required)
+!Description
+|-
+|String...
+|abilities*
+|One or more Strings representing an ability, separated by a comma
+|}
+
+------
+== '''addWeaknesses''' ==
+Adds one or more weaknesses to this hero.
+
+''Example:''
+<source lang="javascript">
+hero.addWeaknesses("fiskheroes:fire");
+</source>
+''or''
+<source lang="javascript">
+hero.addWeaknesses("fiskheroes:cold", "fiskheroes:metal_skin");
+</source>
+{| class="article-table"
+!Type
+!Parameter (* = required)
+!Description
+|-
+|String...
+|weaknesses*
+|One or more Strings representing a weakness, separated by a comma
+|}
+
+------
+== '''addAttribute''' ==
+Adds an attribute modifier to this hero. Available attributes are:
+<source lang="javascript">
+"ARROW_DAMAGE"
+"ATTACK_DAMAGE"
+"BASE_SPEED_LEVELS"
+"BOW_DRAWBACK"
+"FALL_RESISTANCE" 
+"JUMP_HEIGHT"
+"PUNCH_DAMAGE"
+"PUNCH_DAMAGE"
+"SPRINT_SPEED"
+"STEP_HEIGHT"
+"SWORD_DAMAGE"
+</source>
+
+''Example:''
+<source lang="javascript">
+hero.addAttribute("ATTACK_DAMAGE", 1.2, 1); // +120% Attack Damage
+hero.addAttribute("PUNCH_DAMAGE", 6.5, 0); // +6.5 Punch Damage
+hero.addAttribute("SWORD_DAMAGE", -2.0, 0); // -2 Sword Damage
+</source>
+{| class="article-table"
+!Type
+!Parameter (* = required)
+!Description
+|-
+|String
+|key*
+|A key representing the hero attribute to be applied
+|-
+|double
+|value*
+|The value to apply
+|-
+|int
+|operator*
+|[https://minecraft.gamepedia.com/Attribute#Operations Minecraft wiki: Attribute#Operations]
+|}
+
+------
+== '''addKeyBind''' ==
+Supplies this hero with a key bind.
+
+''Example:''
+<source lang="javascript">
+hero.addKeyBind("AIM", "key.point", 1); // Suit Ability 1 = "Point"
+hero.addKeyBind("GROW", "Become Chonky", 2); // Suit Ability 2 = "Become Chonky"
+</source>
+{| class="article-table"
+!Type
+!Parameter (* = required)
+!Description
+|-
+|String
+|id*
+|The id of the ability function to bind this key to
+|-
+|String
+|name*
+|A translation key to be used for the key bind
+|-
+|int
+|key*
+|A number representing the index of the ability key to be used. Must be an integer value between '''1''' and '''5''' (inclusive)
+|}
+
+------
+== '''setHasProperty''' ==
+Specifies what properties are associated with this hero. Available properties are:
+<source lang="javascript">
+"MASK_TOGGLE"
+"BREATHE_UNDERWATER"
+"BREATHE_SPACE"
+</source>
+
+''Example:''
+<source lang="javascript">
+function init(hero) {
+    hero.setHasProperty(thisCanHaveAnyName);
+}
+
+function thisCanHaveAnyName(entity, property) {
+    return property == "BREATHE_SPACE";
+}
+</source>
+{| class="article-table"
+!Type
+!Parameter (* = required)
+!Description
+|-
+|function
+|func*
+|The name of a boolean function to return the result. Passed arguments are ''Entity'' and ''String''
+|}
+
+------
+== '''setHasPermission''' ==
+Specifies what permissions are given to this hero. Available permissions are:
+<source lang="javascript">
+"THROW_SHIELD"
+"USE_SHIELD"
+"USE_COLD_GUN"
+"USE_HEAT_GUN"
+"USE_RIPS_GUN"
+"USE_CHRONOS_RIFLE"
+"USE_GRAPPLING_GUN"
+</source>
+
+''Example:''
+<source lang="javascript">
+function init(hero) {
+    hero.setHasPermission(thisCanHaveAnyName);
+}
+
+function thisCanHaveAnyName(entity, permission) {
+    return permission == "THROW_SHIELD" || permission == "USE_SHIELD";
+}
+</source>
+{| class="article-table"
+!Type
+!Parameter (* = required)
+!Description
+|-
+|function
+|func*
+|The name of a boolean function to return the result. Passed arguments are ''Entity'' and ''String''
+|}
+
+------
+== '''setOnToggleMask''' ==
+Specifies what happens when the mask of this hero is toggled.
+
+''Example:''
+<source lang="javascript">
+function init(hero) {
+    hero.setOnToggleMask(thisCanHaveAnyName);
+}
+
+function thisCanHaveAnyName(entity, state) {
+    if (state) {
+        entity.playSound("fiskheroes:random.fire.off", 1.0, 1.0);
+    }
+    else {
+        entity.playSound("fiskheroes:random.fire.on", 1.0, 1.0);
+    }
+}
+</source>
+{| class="article-table"
+!Type
+!Parameter (* = required)
+!Description
+|-
+|function
+|func*
+|The name of a void function that will be executed whenever this hero's mask is toggled. Passed arguments are ''Entity'' and ''boolean''
+|}
+
+------
+== '''setDefaultScale''' ==
+Sets the default scale for this hero, where 1.0 is normal scale (1.8 blocks tall).
+
+''Example:''
+<source lang="javascript">
+hero.setDefaultScale(1.1);
+</source>
+''or''
+<source lang="javascript">
+function init(hero) {
+    hero.setDefaultScale(thisCanHaveAnyName);
+}
+
+function thisCanHaveAnyName(entity) {
+    return 1.1;
+}
+</source>
+{| class="article-table"
+!Type
+!Parameter (* = required)
+!Description
+|-
+|function ''or'' double
+|func* ''or'' scale*
+|The name of an Object function to return the value. Passed argument is ''Entity''. Alternatively, a double constant value. This is the equivalent of returning that value directly from the function.
+|}
+
+------
+== '''supplyFunction''' ==
+Supplies a constant value or function to be accessed by the hero's abilities.
+
+''Example:''
+<source lang="javascript">
+hero.supplyFunction("getMinSize", 0.0625);
+hero.supplyFunction("getMaxSize", 1.0);
+hero.supplyFunction("isInstant", true);
+</source>
+''or''
+<source lang="javascript">
+function init(hero) {
+    hero.supplyFunction("canAim", thisCanHaveAnyName);
+}
+
+function thisCanHaveAnyName(entity) {
+    return entity.getHeldItem() == null;
+}
+</source>
+''or''
+<source lang="javascript">
+hero.supplyFunction("canAim", true);
+</source>
+{| class="article-table"
+!Type
+!Parameter (* = required)
+!Description
+|-
+|function ''or'' Object
+|func* ''or'' value*
+|The name of an Object function to return the value. Passed argument is ''Entity''. Alternatively, an Object constant value. This is the equivalent of returning that value directly from the function.
+|}
+
+__FORCETOC__
