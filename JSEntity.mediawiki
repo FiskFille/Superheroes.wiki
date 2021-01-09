@@ -209,7 +209,7 @@ Retrieves the value of a data variable for this entity, using interpolation to s
 == '''playSound''' ==
 Retrieves the value of a data variable for this entity, using interpolation to smooth out decimal values. Use only for rendering.
 
-''Returns:'' '''Object''
+''Returns:'' '''void''
 
 ''Example:''
 <source lang="javascript">
