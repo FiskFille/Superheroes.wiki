@@ -2,6 +2,6 @@
 == '''name()''' ==
 Gets the registry name of this power.
 
-''Returns:'' '''String''
+''Returns:'' '''String'''
 
 __FORCETOC__
