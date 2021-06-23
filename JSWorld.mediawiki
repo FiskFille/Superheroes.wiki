@@ -1,0 +1,145 @@
+=Functions=
+== '''getDimension()''' ==
+Gets the dimension id of this world.
+
+''Returns:'' '''Integer'''
+
+------
+== '''name()''' ==
+Gets the name of this world.
+
+''Returns:'' '''String'''
+
+------
+== '''isDaytime()''' ==
+Checks if it is currently daytime in this world.
+
+''Returns:'' '''Boolean'''
+
+------
+== '''isRaining()''' ==
+Checks if it is currently raining in this world.
+
+''Returns:'' '''Boolean'''
+
+------
+== '''isThundering()''' ==
+Checks if it is currently thundering in this world.
+
+''Returns:'' '''Boolean'''
+
+------
+== '''blockAt(x, y, z)''' ==
+Gets the block at the specified x-, y-, and z-coordinates.
+
+''Returns:'' [https://github.com/FiskFille/Superheroes/wiki/JSBlock '''JSBlock''']
+{| class="article-table"
+!Type
+!Parameter
+!Description
+|-
+|Integer
+|x
+|X-coordinate
+|-
+|Integer
+|y
+|Y-coordinate
+|-
+|Integer
+|z
+|Z-coordinate
+|}
+
+------
+== '''blockAt(vector)''' ==
+Gets the block at the x-, y-, and z-coordinates represented by the specified vector.
+
+''Returns:'' [https://github.com/FiskFille/Superheroes/wiki/JSBlock '''JSBlock''']
+{| class="article-table"
+!Type
+!Parameter
+!Description
+|-
+|[https://github.com/FiskFille/Superheroes/wiki/JSVector '''JSVector''']
+|vector
+|Block coordinates
+|}
+
+------
+== '''getBlock(x, y, z)''' ==
+Gets the registry name of the block at the specified x-, y-, and z-coordinates.
+
+''Returns:'' '''String'''
+{| class="article-table"
+!Type
+!Parameter
+!Description
+|-
+|Integer
+|x
+|X-coordinate
+|-
+|Integer
+|y
+|Y-coordinate
+|-
+|Integer
+|z
+|Z-coordinate
+|}
+
+------
+== '''getBlock(vector)''' ==
+Gets the registry name of the block at the x-, y-, and z-coordinates represented by the specified vector.
+
+''Returns:'' '''String'''
+{| class="article-table"
+!Type
+!Parameter
+!Description
+|-
+|[https://github.com/FiskFille/Superheroes/wiki/JSVector '''JSVector''']
+|vector
+|Block coordinates
+|}
+
+------
+== '''getBlockMetadata(x, y, z)''' ==
+Gets the metadata of the block at the specified x-, y-, and z-coordinates.
+
+''Returns:'' '''Integer'''
+{| class="article-table"
+!Type
+!Parameter
+!Description
+|-
+|Integer
+|x
+|X-coordinate
+|-
+|Integer
+|y
+|Y-coordinate
+|-
+|Integer
+|z
+|Z-coordinate
+|}
+
+------
+== '''getBlockMetadata(vector)''' ==
+Gets the metadata of the block at the x-, y-, and z-coordinates represented by the specified vector.
+
+''Returns:'' '''Integer'''
+{| class="article-table"
+!Type
+!Parameter
+!Description
+|-
+|[https://github.com/FiskFille/Superheroes/wiki/JSVector '''JSVector''']
+|vector
+|Block coordinates
+|}
+
+__FORCETOC__
