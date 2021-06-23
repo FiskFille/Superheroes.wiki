@@ -1,0 +1,45 @@
+List available: 
+
+=Functions=
+== '''name()''' ==
+Gets the registry name of this rule.
+
+''Returns:'' '''String''
+
+------
+== '''value()''' ==
+Gets the current value associated with this rule.
+
+''Returns:'' '''undefined (determined by the rule's data type)''
+
+------
+== '''defaultValue()''' ==
+Gets the default value of this rule.
+
+''Returns:'' '''undefined (determined by the rule's data type)''
+
+------
+== '''isBoolean()''' ==
+Checks if the data type of this rule is a Boolean.
+
+''Returns:'' '''Boolean''
+
+------
+== '''isInteger()''' ==
+Checks if the data type of this rule is an Integer.
+
+''Returns:'' '''Boolean''
+
+------
+== '''isFloat()''' ==
+Checks if the data type of this rule is a Float.
+
+''Returns:'' '''Boolean''
+
+------
+== '''isDouble()''' ==
+Checks if the data type of this rule is a Double.
+
+''Returns:'' '''Boolean''
+
+__FORCETOC__
