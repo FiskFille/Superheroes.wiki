@@ -52,7 +52,7 @@ Checks if this entity currently has the specified FiskHeroes status effect appli
 |-
 |String
 |key
-|The namespaced id of the effect that is being checked for (e.g. ''"fiskheroes:velocity_nine"'')
+|The namespaced id of the effect that is being checked for (e.g., ''"fiskheroes:velocity_nine"'')
 |}
 
 ------
