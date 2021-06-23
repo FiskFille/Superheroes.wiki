@@ -1,0 +1,37 @@
+=Functions=
+== '''isEmpty()''' ==
+Checks if this block exists and is a non-air block.
+
+''Returns:'' '''Boolean'''
+
+------
+== '''name()''' ==
+Gets the registry name of this block.
+
+''Returns:'' '''String'''
+
+------
+== '''metadata()''' ==
+Gets the metadata of this block.
+
+''Returns:'' '''Integer'''
+
+------
+== '''hardness()''' ==
+Gets the hardness of this block, i.e. a value representing how long it takes to be mined.
+
+''Returns:'' '''Float'''
+
+------
+== '''item()''' ==
+Gets this block in item form, as it would appear in an inventory.
+
+''Returns:'' [https://github.com/FiskFille/Superheroes/wiki/JSItem '''JSItem''']
+
+------
+== '''itemDropped()''' ==
+Gets the item that this block will drop when mined.
+
+''Returns:'' [https://github.com/FiskFille/Superheroes/wiki/JSItem '''JSItem''']
+
+__FORCETOC__
