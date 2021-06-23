@@ -1,0 +1,45 @@
+Provides a player-specific view of a [https://github.com/FiskFille/Superheroes/wiki/JSEntity JSEntity] object. As a result, '''''JSPlayer inherits all of its functions!'''''
+
+=Functions=
+== '''isCreativeMode()''' ==
+Checks if this player is in creative mode.
+
+''Returns:'' '''Boolean'''
+
+------
+== '''getFoodLevel()''' ==
+Gets the current food hunger level of this player, in half-haunches
+
+''Returns:'' '''Integer'''
+
+------
+== '''getFoodSaturation()''' ==
+Gets the current food saturation level of this player.
+
+''Returns:'' '''Float'''
+
+------
+== '''getExperience()''' ==
+Gets the current total amount of experience points held by this player.
+
+''Returns:'' '''Integer'''
+
+------
+== '''getExperienceLevel()''' ==
+Gets the current experience level that this player is at.
+
+''Returns:'' '''Integer'''
+
+------
+== '''isUsingItem()''' ==
+Checks if this player is currently using an item (e.g., bow, food, sword) by holding down the useItemButton (right-click).
+
+''Returns:'' '''Boolean'''
+
+------
+== '''isBlocking()''' ==
+Checks if this player is currently using an item (e.g., sword) to block by holding down the useItemButton (right-click).
+
+''Returns:'' '''Boolean'''
+
+__FORCETOC__
