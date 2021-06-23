@@ -1,0 +1,35 @@
+= '''Rules''' =
+[https://docs.google.com/spreadsheets/d/16sbeHLmkBPXgdpF85sJGCUe36A80cZeZUHIbZGZb_Fg Spreadsheet]
+
+= '''Attributes'''=
+<source lang="javascript">
+"ARROW_DAMAGE"
+"ATTACK_DAMAGE"
+"BASE_SPEED_LEVELS"
+"BOW_DRAWBACK"
+"FALL_RESISTANCE" 
+"JUMP_HEIGHT"
+"PUNCH_DAMAGE"
+"PUNCH_DAMAGE"
+"SPRINT_SPEED"
+"STEP_HEIGHT"
+"SWORD_DAMAGE"
+</source>
+
+= '''Properties'''=
+<source lang="javascript">
+"MASK_TOGGLE"
+"BREATHE_SPACE"
+</source>
+
+= '''Permissions''' =
+<source lang="javascript">
+"USE_SHIELD"
+"USE_COLD_GUN"
+"USE_HEAT_GUN"
+"USE_RIPS_GUN"
+"USE_CHRONOS_RIFLE"
+"USE_GRAPPLING_GUN"
+</source>
+
+__FORCETOC__
