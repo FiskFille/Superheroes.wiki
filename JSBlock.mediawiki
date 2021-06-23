@@ -1,6 +1,6 @@
 =Functions=
 == '''isEmpty()''' ==
-Checks if this block exists and is a non-air block.
+Checks if this block doesn't exist or is an air block.
 
 ''Returns:'' '''Boolean'''
 
