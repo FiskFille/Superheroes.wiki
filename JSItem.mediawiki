@@ -1,0 +1,91 @@
+=Functions=
+== '''isEmpty()''' ==
+Checks if this item is an empty slot.
+
+''Returns:'' '''Boolean'''
+
+------
+== '''name()''' ==
+Gets the registry name of this item.
+
+''Returns:'' '''String'''
+
+------
+== '''stackSize()''' ==
+Gets the number of items that are in this stack of items.
+
+''Returns:'' '''Integer'''
+
+------
+== '''maxStackSize()''' ==
+Gets the number of items that can be stacked in a single slot for this item type.
+
+''Returns:'' '''Integer'''
+
+------
+== '''damage()''' ==
+Gets the damage (durability removed) of this item. Alternatively, its metadata if it has any.
+
+''Returns:'' '''Integer'''
+
+------
+== '''maxDamage()''' ==
+Gets the max durability of this item, i.e. how much damage it can take before breaking.
+
+''Returns:'' '''Integer'''
+
+------
+== '''displayName()''' ==
+Gets the display name of this item. 
+
+''Returns:'' '''String'''
+
+------
+== '''isRenamed()''' ==
+Checks if this item has been renamed in an anvil.
+
+''Returns:'' '''Boolean'''
+
+------
+== '''isEnchanted()''' ==
+Checks if this item has any enchantments.
+
+''Returns:'' '''Boolean'''
+
+------
+== '''getEnchantmentLevel(id)''' ==
+Gets the level of the specified enchantment on this item, or ''0'' if the enchantment is not present.
+
+''Returns:'' '''Integer'''
+{| class="article-table"
+!Type
+!Parameter
+!Description
+|-
+|Integer
+|id
+|The id of the enchantment
+|}
+
+------
+== '''hasEnchantment(id)''' ==
+Checks if this item has the specified enchantment.
+
+''Returns:'' '''Integer'''
+{| class="article-table"
+!Type
+!Parameter
+!Description
+|-
+|Integer
+|id
+|The id of the enchantment
+|}
+
+------
+== '''nbt()''' ==
+Gets the NBT compound tag of this item.
+
+''Returns:'' [https://github.com/FiskFille/Superheroes/wiki/JSNBT '''JSNBT''']
+
+__FORCETOC__
