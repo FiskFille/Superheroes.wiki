@@ -1,4 +1,4 @@
-List available: 
+List available: [https://github.com/FiskFille/Superheroes/wiki/Lists#rules Lists#rules]
 
 =Functions=
 == '''name()''' ==
