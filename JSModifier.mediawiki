@@ -1,0 +1,28 @@
+=Functions=
+== '''power()''' ==
+Gets the power to which this modifier belongs.
+
+''Returns:'' [https://github.com/FiskFille/Superheroes/wiki/JSPower '''JSPower''']
+
+------
+== '''name()''' ==
+Gets the registry name of this modifier.
+
+''Returns:'' '''String'''
+
+------
+== '''getProperty(key)''' ==
+Gets for this modifier the value associated with the specified modifier property.
+
+''Returns:'' '''undefined (determined by the property's data type)'''
+{| class="article-table"
+!Type
+!Parameter
+!Description
+|-
+|String
+|key
+|The name of the property
+|}
+
+__FORCETOC__
