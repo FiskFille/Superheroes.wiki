@@ -61,7 +61,7 @@ Gets the block at the x-, y-, and z-coordinates represented by the specified vec
 !Parameter
 !Description
 |-
-|[https://github.com/FiskFille/Superheroes/wiki/JSVector '''JSVector''']
+|[https://github.com/FiskFille/Superheroes/wiki/JSVector JSVector]
 |vector
 |Block coordinates
 |}
@@ -99,7 +99,7 @@ Gets the registry name of the block at the x-, y-, and z-coordinates represented
 !Parameter
 !Description
 |-
-|[https://github.com/FiskFille/Superheroes/wiki/JSVector '''JSVector''']
+|[https://github.com/FiskFille/Superheroes/wiki/JSVector JSVector]
 |vector
 |Block coordinates
 |}
@@ -137,7 +137,7 @@ Gets the metadata of the block at the x-, y-, and z-coordinates represented by t
 !Parameter
 !Description
 |-
-|[https://github.com/FiskFille/Superheroes/wiki/JSVector '''JSVector''']
+|[https://github.com/FiskFille/Superheroes/wiki/JSVector JSVector]
 |vector
 |Block coordinates
 |}
