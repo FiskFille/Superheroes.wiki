@@ -4,42 +4,42 @@ List available: [https://github.com/FiskFille/Superheroes/wiki/Lists#rules Lists
 == '''name()''' ==
 Gets the registry name of this rule.
 
-''Returns:'' '''String''
+''Returns:'' '''String'''
 
 ------
 == '''value()''' ==
 Gets the current value associated with this rule.
 
-''Returns:'' '''undefined (determined by the rule's data type)''
+''Returns:'' '''undefined (determined by the rule's data type)'''
 
 ------
 == '''defaultValue()''' ==
 Gets the default value of this rule.
 
-''Returns:'' '''undefined (determined by the rule's data type)''
+''Returns:'' '''undefined (determined by the rule's data type)'''
 
 ------
 == '''isBoolean()''' ==
 Checks if the data type of this rule is a Boolean.
 
-''Returns:'' '''Boolean''
+''Returns:'' '''Boolean'''
 
 ------
 == '''isInteger()''' ==
 Checks if the data type of this rule is an Integer.
 
-''Returns:'' '''Boolean''
+''Returns:'' '''Boolean'''
 
 ------
 == '''isFloat()''' ==
 Checks if the data type of this rule is a Float.
 
-''Returns:'' '''Boolean''
+''Returns:'' '''Boolean'''
 
 ------
 == '''isDouble()''' ==
 Checks if the data type of this rule is a Double.
 
-''Returns:'' '''Boolean''
+''Returns:'' '''Boolean'''
 
 __FORCETOC__
