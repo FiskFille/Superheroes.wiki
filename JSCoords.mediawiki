@@ -1,0 +1,31 @@
+=Functions=
+== '''xCoord()''' ==
+Gets the x-coordinate of these coordinates.
+
+''Returns:'' '''Integer'''
+
+------
+== '''yCoord()''' ==
+Gets the y-coordinate of these coordinates.
+
+''Returns:'' '''Integer'''
+
+------
+== '''zCoord()''' ==
+Gets the z-coordinate of these coordinates.
+
+''Returns:'' '''Integer'''
+
+------
+== '''dimension()''' ==
+Gets the dimension id of these coordinates.
+
+''Returns:'' '''Integer'''
+
+------
+== '''isZero()''' ==
+Checks if these coordinates represent (0,0,0) in the Overworld dimension.
+
+''Returns:'' '''Boolean'''
+
+__FORCETOC__
