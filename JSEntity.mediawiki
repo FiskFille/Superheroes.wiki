@@ -122,6 +122,18 @@ Checks if this entity is currently standing in a block of water.
 ''Returns:'' '''Boolean'''
 
 ------
+== '''isWet()''' ==
+Checks if this entity is either currently standing in a block of water, or is exposed to rain.
+
+''Returns:'' '''Boolean'''
+
+------
+== '''isPunching()''' ==
+Checks if this entity's arm swing animation is currently in progress.
+
+''Returns:'' '''Boolean'''
+
+------
 == '''isDisplayStand()''' ==
 Checks if this entity is a display stand.
 
