@@ -11,6 +11,12 @@ Gets the registry name of this modifier.
 ''Returns:'' '''String'''
 
 ------
+== '''id()''' ==
+Gets the associated id assigned to this modifier using bar notation (domain:name|id), or the registry name if it does not have one.
+
+''Returns:'' '''String'''
+
+------
 == '''getProperty(key)''' ==
 Gets for this modifier the value associated with the specified modifier property.
 
