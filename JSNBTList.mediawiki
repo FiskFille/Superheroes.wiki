@@ -1,0 +1,101 @@
+=Functions=
+------
+== '''type()''' ==
+Gets a String representation of the data type of the keys stored within this list, or ''"EMPTY"'' if it has none. Possible values are:
+<source lang="javascript">
+"STRING"
+"FLOAT"
+"DOUBLE"
+"INT_ARRAY"
+"COMPOUND"
+</source>
+
+''Returns:'' '''String'''
+
+------
+== '''tagCount()''' ==
+Gets the number of tags contained within this list.
+
+''Returns:'' '''Integer'''
+
+------
+== '''getCompoundTag(index)''' ==
+Gets the (JSNBT) value of the sub-tag at the specified index, or a new empty NBT list if no such tag exists at that index.
+Validates that the tag type of this list is '''JSNBT'''.
+
+''Returns:'' [https://github.com/FiskFille/Superheroes/wiki/JSNBT '''JSNBT''']
+{| class="article-table"
+!Type
+!Parameter
+!Description
+|-
+|Integer
+|index
+|The index of the list entry to check
+|}
+
+------
+== '''getString(index)''' ==
+Gets the (String) value of the sub-tag at the specified index, or an empty String if no such tag exists at that index.
+Validates that the tag type of this list is '''String'''.
+
+''Returns:'' '''String'''
+{| class="article-table"
+!Type
+!Parameter
+!Description
+|-
+|Integer
+|index
+|The index of the list entry to check
+|}
+
+------
+== '''getIntArray(index)''' ==
+Gets the (Integer Array) value of the sub-tag at the specified index, or an empty Array if no such tag exists at that index.
+Validates that the tag type of this list is '''Array (Integer)'''.
+
+''Returns:'' '''Array (Integer)'''
+{| class="article-table"
+!Type
+!Parameter
+!Description
+|-
+|Integer
+|index
+|The index of the list entry to check
+|}
+
+------
+== '''getDouble(index)''' ==
+Gets the (Double) value of the sub-tag at the specified index, or ''0'' if no such tag exists at that index.
+Validates that the tag type of this list is '''Double'''.
+
+''Returns:'' '''Double'''
+{| class="article-table"
+!Type
+!Parameter
+!Description
+|-
+|Integer
+|index
+|The index of the list entry to check
+|}
+
+------
+== '''getFloat(index)''' ==
+Gets the (Float) value of the sub-tag at the specified index, or ''0'' if no such tag exists at that index.
+Validates that the tag type of this list is '''Float'''.
+
+''Returns:'' '''Float'''
+{| class="article-table"
+!Type
+!Parameter
+!Description
+|-
+|Integer
+|index
+|The index of the list entry to check
+|}
+
+__FORCETOC__
