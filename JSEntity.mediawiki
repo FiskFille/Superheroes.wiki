@@ -164,6 +164,19 @@ Gets the name of this entity. If this entity is a player, their username will be
 ''Returns:'' '''String'''
 
 ------
+== '''getUUID()''' ==
+Gets the [https://minecraft.fandom.com/wiki/Universally_unique_identifier UUID] of this entity.
+
+''Returns:'' '''String'''
+
+------
+== '''ticksExisted()''' ==
+Gets the amount of ticks (i.e. 1/20ths of a second) that this entity has existed in its current world.
+Note that this is '''''NOT''''' equivalent to the total world playtime for a player.
+
+''Returns:'' '''Integer'''
+
+------
 == '''posX()''' ==
 Gets the x-coordinate of where this entity is in the world.
 
@@ -215,6 +228,21 @@ Retrieves for this entity the current value associated with the specified data v
 |String
 |key
 |The namespaced id of the data variable for which the value is being retrieved: [https://github.com/FiskFille/Superheroes/wiki/Lists#data-variables Lists#data-variables]
+|}
+
+------
+== '''loop(ticks)''' ==
+Gets a number which cycles between 0-1 over time. Use only for rendering.
+
+''Returns:'' '''Double'''
+{| class="article-table"
+!Type
+!Parameter
+!Description
+|-
+|Integer
+|ticks
+|The amount of ticks that each cycle of the loop will last for
 |}
 
 ------
