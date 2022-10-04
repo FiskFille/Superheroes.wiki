@@ -1,7 +1,0 @@
-=Functions=
-== '''name()''' ==
-Gets the registry name of this power.
-
-''Returns:'' '''String'''
-
-__FORCETOC__
